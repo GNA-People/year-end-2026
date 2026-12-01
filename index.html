@@ -350,6 +350,13 @@
   .strategy li b + .s { margin-top: 4px; }
   .answer .s + .s { margin-top: 6px; }
   .answer p { line-height: 1.7; }
+  .m-top { display: flex; align-items: center; justify-content: space-between; gap: 8px 12px; flex-wrap: wrap; }
+  .login { font-family: var(--font-display); font-size: 15px; line-height: 1.2; padding: 6px 12px; border-radius: 999px; border: 2px solid var(--navy); white-space: nowrap; }
+  .login.need { background: var(--navy); color: #fff; }
+  .login.free { background: #fff; color: var(--purple); border-color: var(--purple); }
+  .login { font-size: 18px; padding: 9px 16px; border: 0; }
+  .login.need { background: #d4382c; color: #fff; }
+  .login.free { background: var(--purple); color: #fff; border: 0; }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
   @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
 </style>
@@ -554,7 +561,7 @@
 
     <div class="missions">
       <article class="m-card gold">
-        <span class="m-no">MISSION 01</span>
+        <div class="m-top"><span class="m-no">MISSION 01</span><span class="login need"><span aria-hidden="true">🔒</span> 회사 계정 필수!</span></div>
         <h3>크루 어워즈 투표</h3>
         <p>올해 빛난 크루들을 직접 선정해 주세요.</p>
         <span class="reward">응모권 +1장</span>
@@ -562,7 +569,7 @@
         <span class="btn-note" id="awards-note" hidden>투표 링크를 준비하고 있어요. 곧 열립니다.</span>
       </article>
       <article class="m-card purple">
-        <span class="m-no">MISSION 02</span>
+        <div class="m-top"><span class="m-no">MISSION 02</span><span class="login free"><span aria-hidden="true">🔓</span> 로그인 없이 OK!</span></div>
         <h3>조직문화 서베이</h3>
         <p>더 나은 2027년의 GNA를 위해 여러분의 이야기를 들려주세요.</p>
         <span class="reward">응모권 +1장</span>
